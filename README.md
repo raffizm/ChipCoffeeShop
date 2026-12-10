@@ -165,8 +165,13 @@ Contoh request login:
 
 ```json
 {
-  "email": "customer@example.com",
-  "password": "password"
+  "email": "customer@coffeeshop.com",
+  "password": "customer"
+}
+
+{
+  "email": "admin@coffeeshop.com",
+  "password": "admin"
 }
 ```
 
@@ -272,11 +277,10 @@ Accept: application/json
 
 Beberapa bagian yang masih memiliki keterbatasan:
 
-1. **Payment Gateway:** Integrasi pembayaran online belum tersedia. Proses checkout belum terhubung dengan payment gateway.
-2. **Order Confirmation:** Informasi konfirmasi pesanan menggunakan state navigasi frontend sehingga tidak dipertahankan ketika halaman di-refresh.
-3. **Order Access Control:** Endpoint daftar dan detail pesanan masih perlu penyempurnaan pembatasan akses berdasarkan role dan kepemilikan pesanan.
-4. **Testing:** Pengujian otomatis untuk seluruh fitur dan endpoint belum diterapkan secara menyeluruh.
-5. **Deployment:** Aplikasi masih difokuskan pada penggunaan lokal dan belum dikonfigurasi untuk production deployment.
+1. **Order Confirmation:** Informasi konfirmasi pesanan menggunakan state navigasi frontend sehingga tidak dipertahankan ketika halaman di-refresh.
+2. **Order Access Control:** Endpoint daftar dan detail pesanan masih perlu penyempurnaan pembatasan akses berdasarkan role dan kepemilikan pesanan.
+3. **Testing:** Pengujian otomatis untuk seluruh fitur dan endpoint belum diterapkan secara menyeluruh.
+4. **Deployment:** Aplikasi masih difokuskan pada penggunaan lokal dan belum dikonfigurasi untuk production deployment.
 
 ---
 
